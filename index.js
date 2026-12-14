@@ -18,6 +18,15 @@ app.get('/health', (req, res) => {
     });
 });
 
+// About page
+app.get('/about', (req, res) => {
+    res.send(`
+        <h1>About Student Management System</h1>
+        <p>This application is developed using Node.js and Express.</p>
+        <p>It is used to demonstrate DevOps practices.</p>
+    `);
+});
+
 // Start server
 app.listen(PORT, () => {
     console.log(`Server is running on http://localhost:${PORT}`);
